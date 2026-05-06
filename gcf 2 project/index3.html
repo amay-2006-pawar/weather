@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Modern Weather App</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+
+<body>
+    <div class="header">
+        <h1>Weather Forecast</h1>
+        <div class="toggle" onclick="toggleMode()">
+            <i class="fas fa-moon"></i>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name..." onkeypress="handleKeyPress(event)">
+            <button onclick="getWeather()">
+                <i class="fas fa-search"></i> Search
+            </button>
+        </div>
+
+        <div id="weatherContainer" class="weather-container">
+            <div class="loading" id="loading">
+                <i class="fas fa-spinner"></i>
+            </div>
+            <div id="weatherContent">
+                <!-- Weather content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+  <script src="java gcf.js">
+
+  </script>
+</body>
+</html>
+
